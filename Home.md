@@ -1,5 +1,5 @@
 # Grid-Particles
-## install
+## Install
 Install GridParticles.py just like other add-ons. Do not install render.py
 ## Documentation:
 ### Voxelgrid Main:
